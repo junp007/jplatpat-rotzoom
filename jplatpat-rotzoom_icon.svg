@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="jplatpat-rotzoom_icon.svg"
+   inkscape:export-filename="jplatpat-rotzoom_icon16.png"
+   inkscape:export-xdpi="12"
+   inkscape:export-ydpi="12"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title5">jplatpat-rotzoom_icon</title>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="5.7941077"
+     inkscape:cx="118.30985"
+     inkscape:cy="90.177819"
+     inkscape:window-width="1904"
+     inkscape:window-height="993"
+     inkscape:window-x="1976"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer2" />
+  <defs
+     id="defs1">
+    <rect
+       x="57.644769"
+       y="39.695499"
+       width="78.257701"
+       height="103.94089"
+       id="rect4" />
+    <rect
+       x="27.61426"
+       y="14.497487"
+       width="229.19836"
+       height="125.64488"
+       id="rect1" />
+    <rect
+       x="57.644768"
+       y="39.695499"
+       width="46.771652"
+       height="61.959496"
+       id="rect4-6" />
+    <rect
+       x="57.644768"
+       y="39.695499"
+       width="78.257698"
+       height="103.94089"
+       id="rect4-2" />
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Cross Blur"
+       id="filter6"
+       x="-0.49127284"
+       y="-0.49127284"
+       width="1.9825457"
+       height="1.9825457">
+      <feColorMatrix
+         in="SourceGraphic"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -0.2125 -0.7154 -0.0721 1 0 "
+         result="colormatrix"
+         id="feColorMatrix5" />
+      <feComposite
+         in="SourceGraphic"
+         in2="colormatrix"
+         operator="arithmetic"
+         k2="1"
+         k3="0"
+         k4="0"
+         result="composite"
+         id="feComposite5"
+         k1="0" />
+      <feGaussianBlur
+         stdDeviation="5 0.01"
+         result="blur1"
+         id="feGaussianBlur5" />
+      <feGaussianBlur
+         in="composite"
+         stdDeviation="0.01 5"
+         result="blur2"
+         id="feGaussianBlur6" />
+      <feBlend
+         in="blur2"
+         in2="blur1"
+         mode="darken"
+         result="fbSourceGraphic"
+         id="feBlend6" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix24" />
+      <feColorMatrix
+         id="feColorMatrix25"
+         in="fbSourceGraphic"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -0.2125 -0.7154 -0.0721 1 0 "
+         result="colormatrix" />
+      <feComposite
+         id="feComposite25"
+         in="fbSourceGraphic"
+         in2="colormatrix"
+         operator="arithmetic"
+         k2="1"
+         k3="0"
+         k4="0"
+         result="composite" />
+      <feGaussianBlur
+         id="feGaussianBlur25"
+         stdDeviation="1 0.01"
+         result="blur1" />
+      <feGaussianBlur
+         id="feGaussianBlur26"
+         in="composite"
+         stdDeviation="0.01 1"
+         result="blur2" />
+      <feBlend
+         id="feBlend26"
+         in="blur2"
+         in2="blur1"
+         mode="darken"
+         result="blend" />
+    </filter>
+    <rect
+       x="57.644768"
+       y="39.695499"
+       width="78.257698"
+       height="103.94089"
+       id="rect4-4" />
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="frame">
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.3;stroke-linejoin:round;stroke-dasharray:none"
+       id="rect28"
+       width="33.866665"
+       height="33.866665"
+       x="13.771786"
+       y="10.347836" />
+  </g>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g28"
+       transform="translate(0.87890414,-2.7381391)">
+      <rect
+         style="fill:#ffaaaa;stroke:none;stroke-width:1;stroke-dasharray:none"
+         id="rect3"
+         width="17.854704"
+         height="17.580719"
+         x="26.312853"
+         y="15.670031" />
+      <text
+         xml:space="preserve"
+         transform="matrix(0.26458333,0,0,0.26458333,12.888766,3.1119109)"
+         id="text3"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:AIGDT;-inkscape-font-specification:AIGDT;white-space:pre;shape-inside:url(#rect4);display:inline;fill:none;stroke:#ffffff;stroke-width:3.77953;stroke-dasharray:none"><tspan
+           x="57.644531"
+           y="105.97103"
+           id="tspan5"><tspan
+             style="font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, '"
+             id="tspan3">A</tspan></tspan></text>
+    </g>
+    <g
+       id="g28-7"
+       transform="matrix(0,0.43264918,-0.43264918,0,30.570814,22.612248)">
+      <rect
+         style="fill:#ffaaaa;stroke:none;stroke-width:1;stroke-dasharray:none"
+         id="rect3-7"
+         width="17.854704"
+         height="17.580719"
+         x="26.312853"
+         y="15.670031" />
+      <text
+         xml:space="preserve"
+         transform="matrix(0.26458333,0,0,0.26458333,12.888766,3.1119109)"
+         id="text3-8"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.6667px;font-family:AIGDT;-inkscape-font-specification:AIGDT;white-space:pre;shape-inside:url(#rect4-4);display:inline;fill:none;stroke:#ffffff;stroke-width:3.77953;stroke-dasharray:none"><tspan
+           x="57.644531"
+           y="105.97103"
+           id="tspan7"><tspan
+             style="font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, '"
+             id="tspan6">A</tspan></tspan></text>
+    </g>
+    <path
+       style="fill:#ff0000;stroke:none;stroke-width:0.43985;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 17.868705,34.617714 c 0.633023,-7.506065 5.922483,-10.345136 5.922483,-10.345136 l -2.802169,-1.788228 9.137799,0.286768 -3.735583,6.738588 -0.593511,-3.414225 c 0,0 -4.169589,3.587983 -3.45689,8.542203 z"
+       id="path4"
+       sodipodi:nodetypes="cccccccc" />
+  </g>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>jplatpat-rotzoom_icon</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

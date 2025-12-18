@@ -13,5 +13,11 @@
   ],
   "action": {
     "default_popup": "options.html"
+  },
+  "icons": {
+    "16": "jplatpat-rotzoom_icon16.png",
+    "32": "jplatpat-rotzoom_icon32.png",
+    "48": "jplatpat-rotzoom_icon48.png",
+    "128": "jplatpat-rotzoom_icon128.png"
   }
 }
