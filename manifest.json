@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "J-PlatPat Rotation & Zoom Keeper",
+  "version": "0.1.0",
+  "description": "J-PlatPat図面の回転・拡大率を保持して自動適用します",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.j-platpat.inpit.go.jp/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "options.html"
+  }
+}
